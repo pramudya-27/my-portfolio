@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-primary text-white font-sans antialiased;
+}
+
+a {
+  @apply text-accent transition-colors duration-200;
+}
+
+a:hover {
+  @apply text-orange-400;
+}
+
+.blur-bg {
+  backdrop-filter: blur(12px);
+  background: rgba(35, 47, 62, 0.8);
+}
+
+.card-aws {
+  @apply rounded-2xl bg-[#1c2733] shadow-aws border border-white/5 transition-transform duration-200 ease-out;
+}
+
+.card-aws:hover {
+  @apply -translate-y-1 scale-[1.01];
+}
+
+.button-aws {
+  @apply inline-flex items-center justify-center rounded-full bg-accent text-primary font-semibold px-6 py-3 shadow-aws transition-transform duration-200 ease-out;
+}
+
+.button-aws:hover {
+  @apply scale-105 shadow-lg;
+}
+
+.section-title {
+  @apply text-3xl md:text-4xl font-bold tracking-tight text-white;
+}
+
+.section-subtitle {
+  @apply text-base md:text-lg text-white/70 mt-2 max-w-3xl;
+}
+
+.gradient-bg {
+  background: radial-gradient(circle at top left, rgba(255, 153, 0, 0.35), transparent 60%),
+    radial-gradient(circle at bottom right, rgba(35, 47, 62, 0.9), rgba(35, 47, 62, 1));
+}
